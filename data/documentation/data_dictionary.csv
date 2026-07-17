@@ -1,0 +1,45 @@
+file,variable,type,description
+synthetic_mortality_counts.csv,source_fips,character,County identifier as received; intentionally includes formatting and crosswalk issues.
+synthetic_mortality_counts.csv,year,integer,Calendar year.
+synthetic_mortality_counts.csv,age_group,character,Five-year age category for adults age 25 and older.
+synthetic_mortality_counts.csv,deaths,integer,Simulated mortality count; zero-event rows are omitted.
+county_coverage.csv,fips,character,Target five-digit synthetic county identifier.
+county_coverage.csv,year,integer,Calendar year.
+county_coverage.csv,covered,logical,Whether mortality surveillance covers the county-year.
+county_population_age.csv,fips,character,Target five-digit synthetic county identifier.
+county_population_age.csv,year,integer,Calendar year.
+county_population_age.csv,age_group,character,Five-year age category.
+county_population_age.csv,population,numeric,Synthetic estimated population for the county-year-age cell.
+county_reference.csv,fips,character,Target five-digit synthetic county identifier.
+county_reference.csv,county_name,character,Synthetic county name.
+county_reference.csv,state_fips,character,Two-digit synthetic state identifier.
+county_reference.csv,state_abbr,character,Two-character synthetic state abbreviation.
+county_reference.csv,active_in_target_year,logical,Whether the geography belongs to the target county universe.
+county_rurality.csv,fips,character,Target five-digit synthetic county identifier.
+county_rurality.csv,rurality_code,integer,Synthetic rurality classification code.
+county_rurality.csv,rurality,character,Four-category synthetic rurality classification.
+standard_population.csv,age_group,character,Analysis age group.
+standard_population.csv,standard_population,numeric,2000 U.S. standard population count used to derive adult age-25-plus weights.
+fips_crosswalk.csv,source_fips,character,Identifier appearing in the synthetic source data.
+fips_crosswalk.csv,target_fips,character,Identifier in the target county universe.
+fips_crosswalk.csv,action,character,Documented harmonization action.
+fips_crosswalk.csv,include,logical,Whether records using the source identifier remain in analysis.
+fips_crosswalk.csv,note,character,Plain-language rationale for the crosswalk decision.
+county_mortality_rates.csv,fips,character,Target five-digit synthetic county identifier.
+county_mortality_rates.csv,county_name,character,Synthetic county name.
+county_mortality_rates.csv,state_abbr,character,Synthetic state abbreviation.
+county_mortality_rates.csv,period,character,Pooling period.
+county_mortality_rates.csv,years_in_period,integer,Number of years in the pooling period.
+county_mortality_rates.csv,rurality,character,Synthetic rurality category.
+county_mortality_rates.csv,total_deaths,numeric,Pooled synthetic deaths when mortality coverage is complete.
+county_mortality_rates.csv,person_years,numeric,Pooled adult population denominator across years and age groups.
+county_mortality_rates.csv,crude_rate,numeric,"Overall crude mortality rate per 100,000 adults age 25 and older."
+county_mortality_rates.csv,age_standardized_rate,numeric,"Directly age-standardized mortality rate per 100,000 adults age 25 and older."
+county_mortality_rates.csv,standard_error,numeric,Approximate Poisson standard error for the age-standardized rate.
+county_mortality_rates.csv,ci_lower,numeric,"Lower approximate 95 percent confidence limit, bounded at zero."
+county_mortality_rates.csv,ci_upper,numeric,Upper approximate 95 percent confidence limit.
+county_mortality_rates.csv,relative_standard_error,numeric,Standard error divided by the age-standardized rate.
+county_mortality_rates.csv,suppression_status,character,Suppression classification based on data availability and death count.
+county_mortality_rates.csv,stability_status,character,"Stable, use with caution, suppressed, or unavailable."
+county_mortality_rates.csv,published_rate,numeric,Age-standardized rate after suppression rules are applied.
+county_mortality_rates.csv,data_status,character,Complete or reason the estimate is unavailable.

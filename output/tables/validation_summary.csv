@@ -1,0 +1,13 @@
+metric,value
+Raw synthetic deaths,2210
+Deaths excluded: missing FIPS,2
+Deaths excluded: crosswalk exclusion,1
+Deaths retained after cleaning,2207
+Target counties,32
+Covered zero-event cells completed,904
+Counties with complete five-year coverage,26
+Counties with complete three-year coverage,30
+Suppressed county-period estimates,6
+Use-with-caution county-period estimates,7
+Stable county-period estimates,43
+Unavailable county-period estimates,8

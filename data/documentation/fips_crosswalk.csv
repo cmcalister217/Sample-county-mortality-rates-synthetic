@@ -1,0 +1,3 @@
+source_fips,target_fips,action,include,note
+02999,02901,recode,TRUE,Synthetic historical identifier recoded to the target geography.
+99998,,exclude,FALSE,Synthetic out-of-scope geography included to demonstrate audited exclusion.

@@ -1,0 +1,9 @@
+rurality,period,counties,median_deaths,median_age_standardized_rate,percent_suppressed,percent_use_with_caution,percent_stable,percent_unavailable
+Metropolitan,2015-2019,8,35,20.91280348009095,12.5,12.5,62.5,12.5
+Metropolitan,2017-2019,8,15,20.001476283019784,37.5,25,37.5,0
+Micropolitan,2015-2019,8,43.5,18.842773031691152,0,0,75,25
+Micropolitan,2017-2019,8,26,21.10324689472598,0,25,62.5,12.5
+"Noncore, metro adjacent",2015-2019,8,98,23.13234365925048,0,0,75,25
+"Noncore, metro adjacent",2017-2019,8,33,22.78443749144947,12.5,0,75,12.5
+"Noncore, not metro adjacent",2015-2019,8,50,29.123428865994196,0,12.5,75,12.5
+"Noncore, not metro adjacent",2017-2019,8,32.5,30.772359226958084,12.5,12.5,75,0
