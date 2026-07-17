@@ -55,9 +55,12 @@ A county-period estimate is unavailable when mortality coverage is incomplete fo
 
 The overall crude rate is:
 
-\[
-R_{crude} = \frac{\sum_i D_i}{\sum_i P_i} \times 100{,}000
-\]
+$$
+R_{\text{crude}}
+=
+\frac{\sum_i D_i}{\sum_i P_i}
+\times 100{,}000
+$$
 
 where \(D_i\) and \(P_i\) are deaths and person-years in age group \(i\).
 
@@ -67,21 +70,21 @@ The code calculates the crude rate from total deaths and total person-years. It 
 
 Adult weights are calculated reproducibly by renormalizing the included 2000 U.S. standard-population counts:
 
-\[
+$$
 w_i = \frac{S_i}{\sum_i S_i}
-\]
+$$
 
 Age-specific rates are:
 
-\[
+$$
 r_i = \frac{D_i}{P_i} \times 100{,}000
-\]
+$$
 
 The directly standardized rate is:
 
-\[
-R_{standardized} = \sum_i w_i r_i
-\]
+$$
+R_{\text{standardized}} = \sum_i w_i r_i
+$$
 
 The workflow verifies that all analysis age groups match a standard-population value and that the adult weights sum to one within numeric tolerance.
 
@@ -89,15 +92,21 @@ The workflow verifies that all analysis age groups match a standard-population v
 
 Assuming age-specific death counts are approximately Poisson, the standard error is estimated as:
 
-\[
-SE(R) = 100{,}000 \sqrt{\sum_i \frac{w_i^2 D_i}{P_i^2}}
-\]
+$$
+SE(R)
+=
+100{,}000
+\sqrt{
+\sum_i
+\frac{w_i^2 D_i}{P_i^2}
+}
+$$
 
 The approximate 95% confidence interval is:
 
-\[
+$$
 R \pm 1.96 \times SE(R)
-\]
+$$
 
 The lower confidence limit is bounded at zero. The relative standard error is \(SE(R)/R\) when the standardized rate is positive.
 
